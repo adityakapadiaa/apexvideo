@@ -24,7 +24,8 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XTLN4DPRKL"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-XTLN4DPRKL");
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());var apexInt=false;try{var q=location.search;if(/[?&]internal=1(&|$)/.test(q))localStorage.setItem("apex_internal","1");if(/[?&]internal=0(&|$)/.test(q))localStorage.removeItem("apex_internal");apexInt=localStorage.getItem("apex_internal")==="1"}catch(e){}
+gtag("config","G-XTLN4DPRKL",apexInt?{traffic_type:"internal"}:{});
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.href,where=a.className||"link";
 if(/wa\.me\//.test(h))gtag("event","whatsapp_click",{link_location:where,page_path:location.pathname});
 else if(/youtu\.?be|youtube\.com/.test(h))gtag("event","watch_film",{link_url:h,page_path:location.pathname});
