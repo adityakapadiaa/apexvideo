@@ -136,7 +136,7 @@ function homeRows(p){return p.k==="wedding"?[["Functions",p.fn||NIL],["Year",p.y
 function pageRows(p){return p.k==="wedding"?homeRows(p):[["Format",p.cer||NIL],["Venue",venueOf(p)||NIL],["Year",p.year||NIL],["Organised by",metaOf(p,"Organised by")||NIL]]}
 function creditsHTML(p){
   return `<div class="swap"><h2>${esc(p.title)}${p.l?'<span class="sample">Latest</span>':""}</h2>
-    ${homeRows(p).map(([a,b])=>`<div class="r"><span class="cap">${esc(a)}</span><span class="v">${esc(b)}</span></div>`).join("")}</div>`;
+    ${homeRows(p).filter(r=>r[1]!==NIL).map(([a,b])=>`<div class="r"><span class="cap">${esc(a)}</span><span class="v">${esc(b)}</span></div>`).join("")}</div>`;
 }
 function quotesHTML(p){
   if(!p.q) return `<p class="blurb swap">${esc(p.syn)}</p>`;
@@ -228,7 +228,7 @@ function filmHTML(p){
         <a class="back" href="/films/${nx.id}/" aria-label="Next: ${esc(nx.title)}">${arrow("M5 12h14m-6-6 6 6-6 6")}</a>
       </div>
       <h1 class="ftitle">${words}</h1>
-      <div class="rows">${pageRows(p).map(([a,b])=>`<div class="r"><span class="cap">${esc(a)}</span><span class="v">${esc(b)}</span></div>`).join("")}</div>
+      <div class="rows">${pageRows(p).filter(r=>r[1]!==NIL).map(([a,b])=>`<div class="r"><span class="cap">${esc(a)}</span><span class="v">${esc(b)}</span></div>`).join("")}</div>
       <div class="frame">
         ${p.hl?`<a class="disclink" href="${p.hl}" target="_blank" rel="noopener" aria-label="Watch ${esc(p.title)}">${discEl(p)}</a>`:discEl(p)}
         <div class="btnrow"><a class="dbl" href="https://wa.me/919892951911" target="_blank" rel="noopener">Hire us for your event</a></div>
@@ -239,7 +239,7 @@ function filmHTML(p){
       ${films.length?`<section class="films"><h2>The Films</h2>
         <div class="cer">${films.map(([nm,items])=>`<div class="grp"><h3><span class="cap" style="font-size:10px">${esc(nm)}</span><span class="cap" style="font-size:10px">${String(++n).padStart(2,"0")}</span></h3>${items.map(([t,sub,url,type])=>`<a class="row" href="${url}" target="_blank" rel="noopener"><span><span class="t">${esc(t)}</span>${sub?`<small>${esc(sub)}</small>`:""}</span><span class="go">${type||"Watch"} ↗</span></a>`).join("")}</div>`).join("")}</div>
       </section>`:""}
-      ${wed?"":`<section class="setup"><span class="cap">Setup</span>${setup?`<ul>${setup.split(" · ").map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:`<p>${NIL}</p>`}</section>`}
+      ${wed||!setup?"":`<section class="setup"><span class="cap">Setup</span><ul>${setup.split(" · ").map(x=>`<li>${esc(x)}</li>`).join("")}</ul></section>`}
     </div>
   </article>`;
 }
