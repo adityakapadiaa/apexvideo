@@ -1,34 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://dhavalapexvideo.in/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/weddings/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/about/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/services/live-streaming-mumbai/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/services/event-videography-mumbai/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/services/conference-award-show-coverage/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/services/concert-recording/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/journal/</loc><lastmod>2026-12-14</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url><loc>https://dhavalapexvideo.in/</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://dhavalapexvideo.in/weddings/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://dhavalapexvideo.in/about/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://dhavalapexvideo.in/services/live-streaming-mumbai/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://dhavalapexvideo.in/services/event-videography-mumbai/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://dhavalapexvideo.in/services/conference-award-show-coverage/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://dhavalapexvideo.in/services/concert-recording/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://dhavalapexvideo.in/journal/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://dhavalapexvideo.in/journal/wedding-videography-cost-india/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://dhavalapexvideo.in/journal/wedding-highlight-video-vs-full-film/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/journal/pre-wedding-shoot-ideas/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/journal/pre-wedding-shoot-locations-mumbai/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://dhavalapexvideo.in/journal/pre-wedding-shoot-ideas/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://dhavalapexvideo.in/journal/pre-wedding-shoot-locations-mumbai/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://dhavalapexvideo.in/journal/how-multi-camera-live-streaming-works/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/films/virasat-2026/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/films/janfest-2026/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://dhavalapexvideo.in/films/virasat-2026/</loc><lastmod>2026-12-02</lastmod>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/GeqZB9-NWFo/maxresdefault.jpg</video:thumbnail_loc><video:title>Virasat 2026: 15-day cultural music festival</video:title><video:description>Official videography partner for Virasat 2026, a fifteen-day cultural music festival at the Himalayan Cultural Centre in Dehradun, organised by REACH. Packed houses, some of the biggest names in Indian music, and a multi-camera setup switched live.</video:description><video:player_loc>https://www.youtube.com/embed/GeqZB9-NWFo</video:player_loc><video:duration>84</video:duration><video:publication_date>2026-10-25T03:40:18-07:00</video:publication_date></video:video>
+  </url>
+  <url><loc>https://dhavalapexvideo.in/films/janfest-2026/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://dhavalapexvideo.in/films/mumbai-margazhi-2026/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://dhavalapexvideo.in/films/symphony-of-santoor-2026/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://dhavalapexvideo.in/films/barkha-ritu-2026/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://dhavalapexvideo.in/films/samanvay-2026/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://dhavalapexvideo.in/films/khusrau-kabir-2026/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/films/speak-greasy/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/films/bh-style-icons/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/films/indian-music-conference-2019/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/films/yash-shreya/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/films/shikhar-rasna/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/films/riya-vrajesh/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/films/mayur-bhairavi/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/films/riddhi-gautam/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/films/pooja-vikas/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/films/harsh-hiral/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://dhavalapexvideo.in/films/reema-chaitanya/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://dhavalapexvideo.in/films/speak-greasy/</loc><lastmod>2026-12-02</lastmod>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/pOGfNleMURE/maxresdefault.jpg</video:thumbnail_loc><video:title>Speak Greasy: Food talk show with Gauri Devidayal</video:title><video:description>Speak Greasy, a conversation series hosted by Gauri Devidayal with leading chefs, filmed multi-camera for episodic release.</video:description><video:player_loc>https://www.youtube.com/embed/pOGfNleMURE</video:player_loc><video:duration>1596</video:duration><video:publication_date>2023-10-10T17:30:20-07:00</video:publication_date></video:video>
+  </url>
+  <url><loc>https://dhavalapexvideo.in/films/bh-style-icons/</loc><lastmod>2026-12-02</lastmod>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/8_Isq27cymI/maxresdefault.jpg</video:thumbnail_loc><video:title>BH Style Icons: Awards show</video:title><video:description>Coverage of the BH Style Icons awards, where Anushka Sharma, Ajay Devgn and Kartik Aaryan took home trophies.</video:description><video:player_loc>https://www.youtube.com/embed/8_Isq27cymI</video:player_loc><video:duration>219</video:duration><video:publication_date>2023-04-07T03:30:03-07:00</video:publication_date></video:video>
+  </url>
+  <url><loc>https://dhavalapexvideo.in/films/indian-music-conference-2019/</loc><lastmod>2026-12-02</lastmod>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/0tv93nIqv7I/maxresdefault.jpg</video:thumbnail_loc><video:title>Indian Music Conference: Music conference series, Episode 16</video:title><video:description>Rakesh Chaurasia on flute at the Indian Music Conference 2019, filmed for Banyan Tree Events' episodic series.</video:description><video:player_loc>https://www.youtube.com/embed/0tv93nIqv7I</video:player_loc><video:duration>3518</video:duration><video:publication_date>2020-07-05T07:30:12-07:00</video:publication_date></video:video>
+  </url>
+  <url><loc>https://dhavalapexvideo.in/films/yash-shreya/</loc><lastmod>2026-12-02</lastmod>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/3_bx91CfZM4/maxresdefault.jpg</video:thumbnail_loc><video:title>Yash &amp; Shreya: Wedding films across six ceremonies</video:title><video:description>From the first pooja to the pheras, we followed Yash and Shreya through six ceremonies and cut highlight films of the celebrations.</video:description><video:player_loc>https://www.youtube.com/embed/3_bx91CfZM4</video:player_loc><video:duration>414</video:duration><video:publication_date>2026-06-17T00:52:55-07:00</video:publication_date></video:video>
+  </url>
+  <url><loc>https://dhavalapexvideo.in/films/shikhar-rasna/</loc><lastmod>2026-12-02</lastmod>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/CHFdAPYEqb8/maxresdefault.jpg</video:thumbnail_loc><video:title>Shikhar &amp; Rasna: Wedding highlight</video:title><video:description>Shikhar and Rasna's wedding, cut into a cinematic highlight film.</video:description><video:player_loc>https://www.youtube.com/embed/CHFdAPYEqb8</video:player_loc><video:duration>357</video:duration><video:publication_date>2026-07-06T11:10:57-07:00</video:publication_date></video:video>
+  </url>
+  <url><loc>https://dhavalapexvideo.in/films/riya-vrajesh/</loc><lastmod>2026-12-02</lastmod>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/e5DtDwmW6H0/maxresdefault.jpg</video:thumbnail_loc><video:title>Riya &amp; Vrajesh: Wedding highlight</video:title><video:description>Riya and Vrajesh's wedding at Jolly Gymkhana, Mumbai, filmed multi-camera and cut into a highlight film.</video:description><video:player_loc>https://www.youtube.com/embed/e5DtDwmW6H0</video:player_loc><video:duration>659</video:duration><video:publication_date>2022-06-29T04:30:17-07:00</video:publication_date></video:video>
+  </url>
+  <url><loc>https://dhavalapexvideo.in/films/mayur-bhairavi/</loc><lastmod>2026-12-02</lastmod>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/knSRO8laP54/maxresdefault.jpg</video:thumbnail_loc><video:title>Mayur &amp; Bhairavi: Wedding highlight</video:title><video:description>Mayur and Bhairavi's wedding, told as a highlight film.</video:description><video:player_loc>https://www.youtube.com/embed/knSRO8laP54</video:player_loc><video:duration>444</video:duration><video:publication_date>2023-05-16T03:07:37-07:00</video:publication_date></video:video>
+  </url>
+  <url><loc>https://dhavalapexvideo.in/films/riddhi-gautam/</loc><lastmod>2026-12-02</lastmod>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/A7jZPZHEB8w/maxresdefault.jpg</video:thumbnail_loc><video:title>Riddhi &amp; Gautam: Wedding highlight</video:title><video:description>Riddhi and Gautam's wedding highlight film.</video:description><video:player_loc>https://www.youtube.com/embed/A7jZPZHEB8w</video:player_loc><video:duration>239</video:duration><video:publication_date>2023-02-02T04:30:07-08:00</video:publication_date></video:video>
+  </url>
+  <url><loc>https://dhavalapexvideo.in/films/pooja-vikas/</loc><lastmod>2026-12-02</lastmod>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/gNbr3ObE7x8/maxresdefault.jpg</video:thumbnail_loc><video:title>Pooja &amp; Vikas: Wedding highlight</video:title><video:description>Pooja and Vikas's wedding highlight film.</video:description><video:player_loc>https://www.youtube.com/embed/gNbr3ObE7x8</video:player_loc><video:duration>486</video:duration><video:publication_date>2026-07-06T11:11:14-07:00</video:publication_date></video:video>
+  </url>
+  <url><loc>https://dhavalapexvideo.in/films/harsh-hiral/</loc><lastmod>2026-12-02</lastmod>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/YIHfJD7TpDE/maxresdefault.jpg</video:thumbnail_loc><video:title>Harsh &amp; Hiral: Cinematic pre-wedding film</video:title><video:description>A cinematic pre-wedding film for Harsh and Hiral, shot in Lonavala.</video:description><video:player_loc>https://www.youtube.com/embed/YIHfJD7TpDE</video:player_loc><video:duration>194</video:duration><video:publication_date>2023-04-08T08:30:08-07:00</video:publication_date></video:video>
+  </url>
+  <url><loc>https://dhavalapexvideo.in/films/reema-chaitanya/</loc><lastmod>2026-12-02</lastmod>
+    <video:video><video:thumbnail_loc>https://i.ytimg.com/vi/jgHTyb6HuWs/maxresdefault.jpg</video:thumbnail_loc><video:title>Reema &amp; Chaitanya: Engagement ceremony</video:title><video:description>Reema and Chaitanya's engagement ceremony on film.</video:description><video:player_loc>https://www.youtube.com/embed/jgHTyb6HuWs</video:player_loc><video:duration>378</video:duration><video:publication_date>2026-07-06T11:09:28-07:00</video:publication_date></video:video>
+  </url>
 </urlset>
