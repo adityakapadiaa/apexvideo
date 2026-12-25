@@ -32,6 +32,7 @@ else if(/youtu\.?be|youtube\.com/.test(h))gtag("event","watch_film",{link_url:h,
 else if(/instagram\.com/.test(h))gtag("event","instagram_click",{page_path:location.pathname});},true);</script>
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/logo.png">
+<link rel="preload" as="image" href="/img/podcast-shoot.webp" fetchpriority="high">
 <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=e46fd072f5">
 <script>try{var t=localStorage.getItem("apex-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
@@ -52,6 +53,10 @@ else if(/instagram\.com/.test(h))gtag("event","instagram_click",{page_path:locat
 .also{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
 .also a{font-size:13px;padding:6px 12px;border:1px solid var(--rule-2);border-radius:8px;text-decoration:none;color:var(--soft)}
 .also a:hover{border-color:var(--ink);color:var(--ink)}
+.pgal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:1440px;margin:0 auto;padding-top:clamp(24px,4vw,48px)}
+.pgal img{width:100%;aspect-ratio:4/3;height:auto;object-fit:cover;border-radius:10px;display:block;background:var(--paper-2)}
+.pcred{font-size:11px;color:var(--soft);margin:10px 0 0;text-align:right}
+@media (max-width:700px){.pgal{grid-template-columns:1fr 1fr}.pgal img:last-child{grid-column:span 2;aspect-ratio:16/9}}
 </style>
 </head>
 <body>
@@ -80,8 +85,10 @@ else if(/instagram\.com/.test(h))gtag("event","instagram_click",{page_path:locat
 
 <main id="app" class="svcp">
 <section class="home gut"><div class="intro"><h1>Podcast shoots in Mumbai</h1><span class="cap" style="color:var(--soft)">Mumbai · Since 1987</span></div></section>
+<section class="collage gut"><div class="one"><img src="/img/podcast-shoot.webp" alt="Two people recording a video podcast at a table with microphones, headphones and studio lights" width="1600" height="900" fetchpriority="high" decoding="async"></div></section>
 <section class="sec2 gut split" aria-labelledby="s1"><div><p class="cap">Service</p><h2 id="s1">Video podcasts, shot where you are</h2></div>
 <div class="prose"><p>Apex Video shoots video podcasts in Mumbai with a three-camera crew that comes to you: your office, your home, a studio you like or the venue of an event.</p><p>Most podcast studios in the city rent a room by the hour. We work the other way round. The set is your own space, which looks like you rather than like every other studio show, and your guests do not have to travel across Mumbai to sit in a booth.</p><p>A typical setup is three cameras: one wide on the table and a close-up on each speaker, with clean sound recorded for every voice. We record every camera separately and choose the angles in the edit, which gives the cleanest result. If you want a finished cut straight off the shoot, we can switch the cameras live on set instead.</p><p>Speak Greasy, the food conversation series hosted by Gauri Devidayal with leading chefs, is filmed this way for episodic release.</p><p class="kit cap">In the kit · Three Sony 4K cameras · Broadcast-grade sound · Lighting · Video switcher on request</p></div></section>
+<section class="gut" aria-label="Podcast shoot photos"><div class="pgal"><img src="/img/podcast-camera.webp" alt="Cinema camera with a monitor framing a podcast guest" width="900" height="675" loading="lazy" decoding="async"><img src="/img/podcast-monitor.webp" alt="Camera monitor showing a live shot during a recording" width="900" height="675" loading="lazy" decoding="async"><img src="/img/podcast-table.webp" alt="Podcast table set up with two microphones and headphones" width="900" height="675" loading="lazy" decoding="async"></div><p class="pcred">Illustrative photos: Austin Distel and Sam McGhee on Unsplash</p></section>
 <section class="sec2 gut split" aria-labelledby="s2"><div><p class="cap">Process</p><h2 id="s2">How it works</h2></div>
 <ol class="steps"><li><b>Plan</b><span>Tell us about the show, the number of speakers and where you want to record. We plan the camera angles, sound and light for that space.</span></li><li><b>Set up</b><span>The crew arrives early to set up cameras, microphones and lighting, and checks sound and framing before you start.</span></li><li><b>Record</b><span>You talk; we watch focus, framing and sound on every camera so nothing has to be redone.</span></li><li><b>Deliver</b><span>You receive the recordings from every camera, or the edited episode if you add editing.</span></li></ol></section>
 <section class="sec2 gut split" aria-labelledby="s3p"><div><p class="cap">Pricing</p><h2 id="s3p">What a podcast shoot costs</h2></div>
