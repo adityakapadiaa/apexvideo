@@ -520,3 +520,4 @@ main:has(.next)~footer{margin-top:0}
 .where{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;margin-top:10px}
 .where p{margin:0;font-size:15px;font-weight:600;letter-spacing:-.01em}
 .where .qbtn{width:auto;min-height:40px;padding:0 20px;font-size:14px;border-radius:999px}
+.contact a.tel{border-bottom:0;color:inherit}
