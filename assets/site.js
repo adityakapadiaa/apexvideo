@@ -231,7 +231,7 @@ function filmHTML(p){
       <div class="rows">${pageRows(p).filter(r=>r[1]!==NIL).map(([a,b])=>`<div class="r"><span class="cap">${esc(a)}</span><span class="v">${esc(b)}</span></div>`).join("")}</div>
       <div class="frame">
         ${p.hl?`<a class="disclink" href="${p.hl}" target="_blank" rel="noopener" aria-label="Watch ${esc(p.title)}">${discEl(p)}</a>`:discEl(p)}
-        <div class="btnrow"><a class="dbl" href="https://wa.me/919892951911" target="_blank" rel="noopener">Hire us for your event</a></div>
+        <div class="btnrow"><a class="dbl" href="tel:+919892951911">Hire us for your event</a></div>
       </div>
     </header>
     ${wall}
